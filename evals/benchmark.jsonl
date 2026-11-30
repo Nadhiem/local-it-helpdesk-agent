@@ -1,0 +1,12 @@
+{"id":"leave_notice","question":"How many working days before planned time off should an employee ask?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Flexible time off"]}
+{"id":"leave_approver","question":"Who approves a time-off request?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Flexible time off"]}
+{"id":"urgent_absence","question":"What should someone do if an absence is urgent?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Flexible time off"]}
+{"id":"it_ticket","question":"What details belong in a ticket for a broken company laptop?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Equipment support"]}
+{"id":"it_response","question":"How soon does IT aim to respond to a laptop issue?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Equipment support"]}
+{"id":"expense_deadline","question":"How long after a trip do employees have to submit expenses?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Travel expenses"]}
+{"id":"expense_receipt","question":"At what price is a receipt required for an expense?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Travel expenses"]}
+{"id":"password_handling","question":"Should I put my recovery code in an IT ticket?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Equipment support"]}
+{"id":"computer_paraphrase","question":"What should I report when my work computer stops functioning?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Equipment support"]}
+{"id":"vacation_paraphrase","question":"How early should I tell my supervisor before being away?","answerable":true,"expected_sources":["sample_handbook.md"],"expected_sections":["Flexible time off"]}
+{"id":"bonus_missing","question":"What is the annual performance bonus amount?","answerable":false,"expected_sources":[],"expected_sections":[]}
+{"id":"parental_leave_missing","question":"How many paid parental leave days do employees get?","answerable":false,"expected_sources":[],"expected_sections":[]}
