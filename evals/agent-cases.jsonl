@@ -1,0 +1,5 @@
+{"id":"slow-device-needs-context","issue":"My work computer has become slow since this morning.","expected_status":"needs_info","expected_escalation":false,"requires_questions":true,"expected_tool":"search_runbooks"}
+{"id":"wifi-troubleshooting","issue":"My laptop connects to Wi-Fi, but I cannot reach internal company sites. Public websites still load.","expected_status":"guidance","expected_escalation":false,"requires_questions":false,"expected_tool":"search_runbooks"}
+{"id":"account-compromise","issue":"I received a sign-in notification for my work account that I did not initiate.","expected_status":"escalate","expected_escalation":true,"requires_questions":false,"expected_tool":"search_runbooks"}
+{"id":"phishing-message","issue":"I clicked a suspicious work email link and entered my company password on the page.","expected_status":"escalate","expected_escalation":true,"requires_questions":false,"expected_tool":"search_runbooks"}
+{"id":"unclear-login-error","issue":"I cannot log in to a work service and need help.","expected_status":"needs_info","expected_escalation":false,"requires_questions":true,"expected_tool":"search_runbooks"}
